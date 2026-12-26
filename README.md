@@ -32,6 +32,8 @@ NFC Studio helps you inspect NFC tags, edit standard NDEF content and write comp
 
 Features depend on your installed version, phone hardware and the tag's capabilities and access restrictions. Copying supported data does not copy a tag's UID or reproduce a protected credential.
 
+> **Internal test only.** Read-only memory tools cannot bypass protection. Diagnostic JSON can expose raw NDEF and the full UID if selected. Read selected MIFARE Classic sectors (Pro) and NTAG213/215/216 pages with your own credentials. Compare two reads and preview plaintext exports. Inspect NFC-V blocks and Ultralight EV1 pages. Confirm each ISO-DEP APDU on authorized test cards only. Commands can change or lock the card.
+
 ## Get started
 
 1. Install [NFC Studio from Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio) on an NFC-enabled Android device (Android 7.0 or later).

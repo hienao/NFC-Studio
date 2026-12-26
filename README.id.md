@@ -23,6 +23,8 @@
 
 NFC Studio menampilkan teknologi, kapasitas, status tulis, dan rekaman NDEF. Tulis teks, tautan, Wi-Fi, atau kontak ke tag yang kompatibel, lalu verifikasi dengan membaca kembali. Riwayat, templat, dan tag bernama disimpan di perangkat tanpa akun. Impor konten QR yang didukung dan pindahkan data lokal melalui JSON.
 
+> **Khusus pengujian internal.** Pembaca memori tidak melewati proteksi. JSON diagnostik dapat memuat NDEF mentah dan UID lengkap jika dipilih. Baca sektor MIFARE Classic (Pro) dan halaman NTAG213/215/216 yang diizinkan dengan kredensial Anda. Bandingkan dua hasil dan tinjau ekspor teks biasa. Lihat blok NFC-V dan halaman Ultralight EV1. Konfirmasikan setiap APDU ISO-DEP hanya pada kartu uji yang diizinkan. Perintah dapat mengubah atau mengunci kartu.
+
 ## Mulai
 
 1. Instal pada perangkat ber-NFC dengan Android 7.0 atau lebih baru.

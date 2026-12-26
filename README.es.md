@@ -23,6 +23,8 @@
 
 NFC Studio muestra tecnologías, capacidad, estado de escritura y registros NDEF. Escribe texto, enlaces, Wi-Fi o contactos en etiquetas compatibles y verifica el resultado mediante una nueva lectura. El historial, las plantillas y las etiquetas con nombre se guardan en el dispositivo, sin crear una cuenta. Importa contenido QR compatible y mueve datos locales con JSON.
 
+> **Solo en pruebas internas.** La lectura de memoria no elude protecciones. El JSON de diagnóstico puede incluir NDEF sin procesar y, si se elige, el UID completo. Lee sectores autorizados de MIFARE Classic (Pro) y páginas NTAG213/215/216 con tus credenciales. Compara dos lecturas y revisa la exportación en texto sin cifrar. Consulta bloques NFC-V y páginas Ultralight EV1. Confirma cada APDU ISO-DEP solo en tarjetas de prueba autorizadas. Los comandos pueden modificar o bloquear la tarjeta.
+
 ## Primeros pasos
 
 1. Instala la aplicación en un dispositivo con NFC y Android 7.0 o posterior.

@@ -32,6 +32,8 @@ NFC Studio 帮你检查 NFC 标签、编辑标准 NDEF 内容并写入兼容标�
 
 具体功能取决于安装版本、手机 NFC 硬件、标签能力和访问限制。复制受支持的数据不等于复制 UID，也不能复现受保护的凭证。
 
+> **仅限内测。** 只读存储区工具不能绕过保护。诊断 JSON 可能含原始 NDEF 和按选择显示的完整 UID。 使用自有凭据只读授权的 MIFARE Classic 扇区（Pro）和 NTAG213/215/216 用户页，比较两次读取并预览明文导出。可查看 NFC-V 块和 Ultralight EV1 用户页。ISO-DEP APDU 仅用于授权测试卡，逐条确认，指令可能修改或锁定卡片。
+
 ## 开始使用
 
 1. 在支持 NFC 的 Android 设备上安装 [NFC Studio](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio)，要求 Android 7.0 或更高版本。
