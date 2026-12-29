@@ -5,7 +5,7 @@
 <p align="center"><strong>読む。理解する。書き込む。</strong></p>
 <p align="center">Android 用の実用的な NFC タグツール。</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_ja">Google Play で入手</a> · <a href="https://apps.51cloud.de/ja/nfc-studio/">公式サイト</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_ja&listing=read-write">Google Play で入手</a> · <a href="https://apps.51cloud.de/ja/nfc-studio/">公式サイト</a></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · 日本語 · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -31,7 +31,7 @@ NFC Studio はタグの技術、容量、書き込み状態、NDEF レコード�
 
 [ゲスト用 Wi-Fi](https://apps.51cloud.de/ja/nfc-studio/#section-2-ja) · [テーブルのメニュー URL](https://apps.51cloud.de/ja/nfc-studio/#section-3-ja) · [デジタル名刺](https://apps.51cloud.de/ja/nfc-studio/#section-4-ja) · [読めても書けないとき](https://apps.51cloud.de/ja/nfc-studio/#section-5-ja)
 
-[Pro の一括書き込み · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_ja)
+[Pro の一括書き込み · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_ja&listing=pro-batch)
 
 ## はじめに
 

@@ -5,7 +5,7 @@
 <p align="center"><strong>Read. Understand. Write.</strong></p>
 <p align="center">Practical NFC tag tools for Android.</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en">Get it on Google Play</a> · <a href="https://apps.51cloud.de/nfc-studio/">Website</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en&listing=read-write">Get it on Google Play</a> · <a href="https://apps.51cloud.de/nfc-studio/">Website</a></p>
 
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -40,11 +40,11 @@ Features depend on your installed version, phone hardware and the tag's capabili
 
 [Guest Wi-Fi](https://apps.51cloud.de/nfc-studio/#section-2-en) · [A menu URL for each table](https://apps.51cloud.de/nfc-studio/#section-3-en) · [A digital business card](https://apps.51cloud.de/nfc-studio/#section-4-en) · [Why can I read a tag but not write it?](https://apps.51cloud.de/nfc-studio/#section-5-en)
 
-[Batch writing with Pro · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_en)
+[Batch writing with Pro · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_en&listing=pro-batch)
 
 ## Get started
 
-1. Install [NFC Studio from Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en) on an NFC-enabled Android device (Android 7.0 or later).
+1. Install [NFC Studio from Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en&listing=read-write) on an NFC-enabled Android device (Android 7.0 or later).
 2. Enable NFC in Android settings, open the app and hold a supported tag near the phone's NFC antenna.
 3. Inspect the result. To write, prepare NDEF content and follow the write prompt with a compatible writable tag. Keep it still until the operation and verification finish.
 

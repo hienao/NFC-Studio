@@ -5,7 +5,7 @@
 <p align="center"><strong>读取、理解、写入。</strong></p>
 <p align="center">面向 Android 的实用 NFC 标签工具。</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_zh">前往 Google Play</a> · <a href="https://apps.51cloud.de/zh/nfc-studio/">官方网站</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_zh&listing=read-write">前往 Google Play</a> · <a href="https://apps.51cloud.de/zh/nfc-studio/">官方网站</a></p>
 
 <p align="center"><a href="README.md">English</a> · 简体中文 · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -40,11 +40,11 @@ NFC Studio 帮你检查 NFC 标签、编辑标准 NDEF 内容并写入兼容标�
 
 [访客 Wi-Fi](https://apps.51cloud.de/zh/nfc-studio/#section-2-zh) · [餐桌菜单网址](https://apps.51cloud.de/zh/nfc-studio/#section-3-zh) · [电子名片](https://apps.51cloud.de/zh/nfc-studio/#section-4-zh) · [为什么只能读，不能写？](https://apps.51cloud.de/zh/nfc-studio/#section-5-zh)
 
-[Pro 批量写入 · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_zh)
+[Pro 批量写入 · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_zh&listing=pro-batch)
 
 ## 开始使用
 
-1. 在支持 NFC 的 Android 设备上安装 [NFC Studio](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_zh)，要求 Android 7.0 或更高版本。
+1. 在支持 NFC 的 Android 设备上安装 [NFC Studio](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_zh&listing=read-write)，要求 Android 7.0 或更高版本。
 2. 在系统设置中开启 NFC，打开应用，将兼容标签靠近手机 NFC 天线区域。
 3. 查看读取结果；需要写入时，准备 NDEF 内容并按照提示贴近兼容的可写标签，保持稳定直至操作和验证完成。
 
