@@ -5,7 +5,7 @@
 <p align="center"><strong>読む。理解する。書き込む。</strong></p>
 <p align="center">Android 用の実用的な NFC タグツール。</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio">Google Play で入手</a> · <a href="https://hienao-apps.pages.dev/nfc-studio/">公式サイト</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_ja">Google Play で入手</a> · <a href="https://apps.51cloud.de/ja/nfc-studio/">公式サイト</a></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · 日本語 · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -23,7 +23,15 @@
 
 NFC Studio はタグの技術、容量、書き込み状態、NDEF レコードを確認し、互換性のあるタグにテキスト、URL、Wi-Fi、連絡先などを書き込めます。書き込み後は読み戻して検証します。履歴、テンプレート、名前付きタグは端末内に保存され、アカウントは不要です。対応する QR 内容の取り込みやローカル JSON の入出力も利用できます。
 
-> **内部テスト限定。** 読み取り専用ツールで保護は解除できません。診断 JSON には生の NDEF と、選択時には完全な UID が含まれる場合があります。 お持ちの認証情報で MIFARE Classic の許可されたセクター（Pro）と NTAG213/215/216 のページを読み取り、2 回の結果を比較し、平文出力を確認できます。NFC-V のブロックと Ultralight EV1 のページも表示できます。ISO-DEP APDU は許可されたテストカードでのみ、毎回確認して送信してください。カードが変更またはロックされる場合があります。
+> **許可された範囲で利用**
+>
+> 読み取り専用ツールで保護は解除できません。診断 JSON には生の NDEF と、選択時には完全な UID が含まれる場合があります。 お持ちの認証情報で MIFARE Classic の許可されたセクター（Pro）と NTAG213/215/216 のページを読み取り、2 回の結果を比較し、平文出力を確認できます。NFC-V のブロックと Ultralight EV1 のページも表示できます。ISO-DEP APDU は許可されたテストカードでのみ、毎回確認して送信してください。カードが変更またはロックされる場合があります。
+>
+> 許可された NTAG ページの読み取りに Pro は不要です。認証書き込みは別の機能で、Pro と有効な認証情報、対応タグが必要です。
+
+[ゲスト用 Wi-Fi](https://apps.51cloud.de/ja/nfc-studio/#section-2-ja) · [テーブルのメニュー URL](https://apps.51cloud.de/ja/nfc-studio/#section-3-ja) · [デジタル名刺](https://apps.51cloud.de/ja/nfc-studio/#section-4-ja) · [読めても書けないとき](https://apps.51cloud.de/ja/nfc-studio/#section-5-ja)
+
+[Pro の一括書き込み · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_ja)
 
 ## はじめに
 
@@ -37,7 +45,7 @@ NFC Studio はタグの技術、容量、書き込み状態、NDEF レコード�
 
 基本の読み書き、検証、履歴、テンプレート、JSON バックアップは無料です。Pro は一括書き込み、比較、CSV/PDF レポート、対応する認証書き込み、NTAG21x/MIFARE Classic ツールを提供し、有効期間中はバナー広告を表示しません。
 
-メインアプリ内で任意に開始する 7 日間の試用、または買い切りを選べます。試用は支払い不要で、終了時に自動課金されません。1.1.14 は年間プランを追加し、2026 年 10 月 28 日に審査提出済みですが、公開は未確認です。年間プランは Google Play で解約しない限り自動更新されます。利用可能なプランと現地価格は購入前に表示されます。購入の復元は元の Play アカウントで行います。
+メインアプリ内で任意に開始する 7 日間の試用、または買い切りを選べます。試用は支払い不要で、終了時に自動課金されません。年間プランは Google Play で解約しない限り自動更新されます。利用可能なプランと現地価格は購入前に表示されます。購入の復元は元の Play アカウントで行います。
 
 ## データとサポート
 
@@ -49,4 +57,4 @@ NFC Studio はタグの技術、容量、書き込み状態、NDEF レコード�
 
 このリポジトリは紹介・文書・フィードバック用です。非公開のアプリソースは含まず、アプリや素材のオープンソース利用許諾も付与しません。
 
-[公式サイト (EN/ZH/JA/DE)](https://hienao-apps.pages.dev/nfc-studio/) · [プライバシーポリシー（英語・中国語・日本語・ドイツ語）](https://hienao-apps.pages.dev/nfc-studio/privacy/) · [サポート](mailto:shiwentao666@gmail.com)
+[公式サイト (EN/ZH/JA/DE)](https://apps.51cloud.de/ja/nfc-studio/) · [プライバシーポリシー（英語・中国語・日本語・ドイツ語）](https://hienao-apps.pages.dev/ja/nfc-studio/privacy/) · [サポート](mailto:shiwentao666@gmail.com)

@@ -5,7 +5,7 @@
 <p align="center"><strong>Leia. Entenda. Grave.</strong></p>
 <p align="center">Ferramentas NFC práticas para Android.</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio">Baixar no Google Play</a> · <a href="https://hienao-apps.pages.dev/nfc-studio/">Site</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_pt-br">Baixar no Google Play</a> · <a href="https://apps.51cloud.de/nfc-studio/">Site</a></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · Português (Brasil) · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -23,7 +23,15 @@
 
 O NFC Studio mostra tecnologias, capacidade, estado de gravação e registros NDEF. Grave textos, links, Wi-Fi ou contatos em tags compatíveis e confira o resultado com uma nova leitura. Histórico, modelos e tags nomeadas ficam no aparelho, sem criar conta. Importe conteúdo QR compatível e transfira dados locais por JSON.
 
-> **Apenas em testes internos.** A leitura da memória não contorna proteções. O JSON de diagnóstico pode incluir dados NDEF brutos e, se selecionado, o UID completo. Com as suas credenciais, leia setores autorizados MIFARE Classic (Pro) e páginas NTAG213/215/216. Compare duas leituras e reveja a exportação em texto simples. Consulte blocos NFC-V e páginas Ultralight EV1. Confirme cada APDU ISO-DEP apenas em cartões de teste autorizados. Os comandos podem alterar ou bloquear o cartão.
+> **Somente com autorização**
+>
+> A leitura da memória não contorna proteções. O JSON de diagnóstico pode incluir dados NDEF brutos e, se selecionado, o UID completo. Com as suas credenciais, leia setores autorizados MIFARE Classic (Pro) e páginas NTAG213/215/216. Compare duas leituras e reveja a exportação em texto simples. Consulte blocos NFC-V e páginas Ultralight EV1. Confirme cada APDU ISO-DEP apenas em cartões de teste autorizados. Os comandos podem alterar ou bloquear o cartão.
+>
+> A leitura autorizada de páginas NTAG não exige Pro. A gravação autenticada exige Pro, credenciais válidas e uma etiqueta compatível.
+
+**EN** · [Wi-Fi de visitantes](https://apps.51cloud.de/nfc-studio/#section-2-en) · [URL do cardápio](https://apps.51cloud.de/nfc-studio/#section-3-en) · [Cartão de visita](https://apps.51cloud.de/nfc-studio/#section-4-en) · [Falhas de gravação](https://apps.51cloud.de/nfc-studio/#section-5-en)
+
+[Gravação em lote com Pro · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_pt-br)
 
 ## Primeiros passos
 
@@ -37,7 +45,7 @@ O suporte depende da versão, do hardware, da capacidade e das restrições de a
 
 Leitura, gravação NDEF padrão, verificação, histórico, modelos e backup JSON são gratuitos. O Pro oferece gravação em lote, comparação, relatórios CSV/PDF, gravação autenticada compatível e ferramentas NTAG21x/MIFARE Classic. Banners não aparecem enquanto o Pro está ativo.
 
-No aplicativo principal, você pode iniciar um teste de sete dias ou comprar acesso vitalício com pagamento único. O teste não exige pagamento e não cobra ao terminar. A versão 1.1.14 adiciona assinatura anual, enviada para análise em 28 de outubro de 2026; a disponibilidade pública ainda não foi confirmada. A assinatura anual renova automaticamente, salvo cancelamento no Google Play. Planos disponíveis e preços locais aparecem antes da compra. Restaure compras com a conta original do Play.
+No aplicativo principal, você pode iniciar um teste de sete dias ou comprar acesso vitalício com pagamento único. O teste não exige pagamento e não cobra ao terminar. A assinatura anual renova automaticamente, salvo cancelamento no Google Play. Planos disponíveis e preços locais aparecem antes da compra. Restaure compras com a conta original do Play.
 
 ## Dados e ajuda
 
@@ -49,4 +57,4 @@ Interface e apresentações estão disponíveis em inglês, chinês, japonês, a
 
 Este repositório reúne apresentação, documentação e feedback. O código do aplicativo é privado; nenhuma licença de código aberto para o app ou seus recursos é concedida aqui.
 
-[Site (EN/ZH/JA/DE)](https://hienao-apps.pages.dev/nfc-studio/) · [Privacidade (EN/ZH/JA/DE)](https://hienao-apps.pages.dev/nfc-studio/privacy/) · [Suporte](mailto:shiwentao666@gmail.com)
+[Site (EN/ZH/JA/DE)](https://apps.51cloud.de/nfc-studio/) · [Privacidade (EN/ZH/JA/DE)](https://hienao-apps.pages.dev/nfc-studio/privacy/) · [Suporte](mailto:shiwentao666@gmail.com)

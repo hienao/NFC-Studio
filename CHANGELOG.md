@@ -15,4 +15,4 @@ Submitted on 2026-10-28. Public availability is not yet confirmed. / 2026 年 10
 - 年度订阅自动续费，可在 Google Play 管理或取消，可用方案与当地价格在购买前显示。
 - 完善购买恢复与订阅状态刷新。
 
-[Install or update / 安装或更新](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio)
+[Install or update / 安装或更新](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=changelog_en_zh)

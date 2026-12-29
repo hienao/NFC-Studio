@@ -5,7 +5,7 @@
 <p align="center"><strong>Read. Understand. Write.</strong></p>
 <p align="center">Practical NFC tag tools for Android.</p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio">Get it on Google Play</a> · <a href="https://hienao-apps.pages.dev/nfc-studio/">Website</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en">Get it on Google Play</a> · <a href="https://apps.51cloud.de/nfc-studio/">Website</a></p>
 
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.ar.md">العربية</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -32,11 +32,19 @@ NFC Studio helps you inspect NFC tags, edit standard NDEF content and write comp
 
 Features depend on your installed version, phone hardware and the tag's capabilities and access restrictions. Copying supported data does not copy a tag's UID or reproduce a protected credential.
 
-> **Internal test only.** Read-only memory tools cannot bypass protection. Diagnostic JSON can expose raw NDEF and the full UID if selected. Read selected MIFARE Classic sectors (Pro) and NTAG213/215/216 pages with your own credentials. Compare two reads and preview plaintext exports. Inspect NFC-V blocks and Ultralight EV1 pages. Confirm each ISO-DEP APDU on authorized test cards only. Commands can change or lock the card.
+> **Authorized access**
+>
+> Read-only memory tools cannot bypass protection. Diagnostic JSON can expose raw NDEF and the full UID if selected. Read selected MIFARE Classic sectors (Pro) and NTAG213/215/216 pages with your own credentials. Compare two reads and preview plaintext exports. Inspect NFC-V blocks and Ultralight EV1 pages. Confirm each ISO-DEP APDU on authorized test cards only. Commands can change or lock the card.
+>
+> Authorized NTAG page reads do not require Pro. Authenticated writing is separate and requires Pro, valid credentials and a compatible tag.
+
+[Guest Wi-Fi](https://apps.51cloud.de/nfc-studio/#section-2-en) · [A menu URL for each table](https://apps.51cloud.de/nfc-studio/#section-3-en) · [A digital business card](https://apps.51cloud.de/nfc-studio/#section-4-en) · [Why can I read a tag but not write it?](https://apps.51cloud.de/nfc-studio/#section-5-en)
+
+[Batch writing with Pro · Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=batch_en)
 
 ## Get started
 
-1. Install [NFC Studio from Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio) on an NFC-enabled Android device (Android 7.0 or later).
+1. Install [NFC Studio from Google Play](https://play.google.com/store/apps/details?id=com.hienao.nfc.studio&utm_source=github&utm_campaign=read_write_en) on an NFC-enabled Android device (Android 7.0 or later).
 2. Enable NFC in Android settings, open the app and hold a supported tag near the phone's NFC antenna.
 3. Inspect the result. To write, prepare NDEF content and follow the write prompt with a compatible writable tag. Keep it still until the operation and verification finish.
 
@@ -54,7 +62,7 @@ Features depend on your installed version, phone hardware and the tag's capabili
 
 Pro is available inside the main app: start a seven-day trial when you choose, or make a one-time lifetime purchase. The local trial does not require payment and does not charge automatically when it ends. Restore eligible purchases through Google Play using the purchasing account.
 
-**Annual plan:** version 1.1.14 adds an annual Pro subscription alongside lifetime purchase. It was submitted for review on October 28, 2026; public availability is not yet confirmed. Annual subscriptions renew automatically unless canceled in Google Play. Available plans and local prices are shown in the app before purchase. A separate legacy Pro app is not required for the current main-app upgrade path.
+**Annual plan:** Annual subscriptions renew automatically unless canceled in Google Play. Available plans and local prices are shown in the app before purchase. A separate legacy Pro app is not required for the current main-app upgrade path.
 
 ## Your tags, on your device
 
@@ -76,4 +84,4 @@ Documentation corrections and translations are welcome; see [how to contribute](
 
 This is the public home for NFC Studio's introduction, documentation and feedback. Application source code is private and is not distributed here. This repository does not grant an open-source license to the app or its assets.
 
-[Website](https://hienao-apps.pages.dev/nfc-studio/) · [Privacy policy](https://hienao-apps.pages.dev/nfc-studio/privacy/) · [Support](mailto:shiwentao666@gmail.com)
+[Website](https://apps.51cloud.de/nfc-studio/) · [Privacy policy](https://hienao-apps.pages.dev/nfc-studio/privacy/) · [Support](mailto:shiwentao666@gmail.com)
